@@ -2,7 +2,7 @@
 
 > 仓库：`Man-driver-common`（本地 `通用驱动库`）
 > 状态：**P0 设计草案，未实现、未冻结 ABI**；2026-12-19。Gate-L 未过，按 D72 不写代码。
-> 依据：`驱动核心库/docs/driver-core-contract.md`、`docs/mock-harness-spec.md`、`C:\Users\20823\Desktop\驱动库-开发规划清单.md`、D58（P0 覆盖）、编辑器 26.8.8/ED-51。
+> 依据：`驱动核心库/docs/driver-core-contract.md`、`docs/mock-harness-spec.md`、`C:\Users\20823\Desktop\驱动核心库\docs\驱动库-开发规划清单.md`、D58（P0 覆盖）、编辑器 26.8.8/ED-51。
 > 本文件只定**便携驱动的逻辑契约**（能力/配置/操作/错误/测试）；不绑定具体 MCU/寄存器布局、不写板级 pinmux/启动，不是最终 API/ABI。
 
 ## 1. 范围与共同约定
